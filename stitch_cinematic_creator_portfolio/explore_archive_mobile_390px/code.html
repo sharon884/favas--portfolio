@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Archive — [Your Full Name] | Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#101010',
+        'charcoal': '#1B1B1B',
+        'warm-alabaster': '#F4F1EB',
+        'muted-gold': '#C8A97E',
+        'accent': '#C8A97E',
+        'success': '#2E7D5B',
+        'light-primary': '#735A36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8A97E',
+        'light-on-primary-container': '#533E1C',
+        'light-secondary': '#6A5C4B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2E0C9',
+        'light-on-secondary-container': '#514534',
+        'light-background': '#F4F1EB',
+        'light-on-background': '#1B1B1B',
+        'light-surface': '#F4F1EB',
+        'light-on-surface': '#1B1B1B',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#ECE7DF',
+        'light-surface-container-high': '#E3DDD3',
+        'light-on-surface-variant': '#4E453B',
+        'light-outline': '#7F766A',
+        'light-outline-variant': '#D1C5B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#E5C497',
+        'dark-on-primary': '#402D0C',
+        'dark-primary-container': '#C8A97E',
+        'dark-on-primary-container': '#281800',
+        'dark-secondary': '#D6C4AE',
+        'dark-on-secondary': '#392F20',
+        'dark-secondary-container': '#514534',
+        'dark-on-secondary-container': '#F2E0C9',
+        'dark-background': '#101010',
+        'dark-on-background': '#F4F1EB',
+        'dark-surface': '#101010',
+        'dark-on-surface': '#F4F1EB',
+        'dark-surface-container-low': '#1B1B1B',
+        'dark-surface-container': '#221F1C',
+        'dark-surface-container-high': '#2D2926',
+        'dark-on-surface-variant': '#D1C5B7',
+        'dark-outline': '#9A8F83',
+        'dark-outline-variant': '#36322E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Recursive:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .archive-card { animation: fadeSlideUp 380ms cubic-bezier(0.2, 0, 0, 1) both; }
+  </style>
+</head>
+<body class="bg-obsidian text-dark-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-obsidian/95 border-b border-dark-outline-variant">
+    <div class="px-5 h-16 flex items-center justify-between gap-4">
+      <a href="../portfolio-mobile/PortfolioMobile.html" class="inline-flex items-center gap-2 text-dark-on-surface">
+        <span class="material-symbols-outlined text-title-lg text-muted-gold" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Explore</span>
+      </a>
+      <a href="../portfolio-mobile/PortfolioMobile.html#contact" class="px-3.5 py-2 rounded-sm bg-muted-gold text-obsidian font-label text-label-sm uppercase tracking-wider">Hire Me</a>
+    </div>
+  </header>
+
+  <main class="flex-1 px-5 py-8 flex flex-col gap-6">
+    <div class="flex flex-col gap-2">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-gold">Visual Archive</span>
+      <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Explore All Work</h1>
+    </div>
+
+    <label class="relative flex items-center">
+      <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+      <input id="me-search" type="search" placeholder="Search title, genre, or location..." class="w-full pl-11 pr-4 py-3 rounded-sm bg-charcoal border border-dark-outline-variant text-dark-on-surface placeholder-dark-on-surface-variant font-body text-body-md">
+    </label>
+
+    <div class="flex items-center gap-2 overflow-x-auto pb-2">
+      <button type="button" data-me-type="all" class="me-type-btn px-3.5 py-2 rounded-sm bg-muted-gold text-obsidian font-label text-label-sm uppercase shrink-0">All</button>
+      <button type="button" data-me-type="photo" class="me-type-btn px-3.5 py-2 rounded-sm bg-charcoal border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm uppercase shrink-0">Photos</button>
+      <button type="button" data-me-type="video" class="me-type-btn px-3.5 py-2 rounded-sm bg-charcoal border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm uppercase shrink-0">Videos</button>
+      <button type="button" data-me-type="project" class="me-type-btn px-3.5 py-2 rounded-sm bg-charcoal border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm uppercase shrink-0">Projects</button>
+    </div>
+
+    <div id="me-list" class="flex flex-col gap-5"></div>
+  </main>
+
+  <footer class="bg-obsidian py-8 px-5 border-t border-dark-outline-variant">
+    <p class="font-body text-body-sm text-dark-on-surface-variant">© 2026 [Your Full Name] · Dubai, UAE</p>
+  </footer>
+
+  <script data-stitch-original-script="8e35ca53ad8f61cf===../../images/photo_portrait_studio.jpg|||0dc64483180e6318===../../images/photo_desert_dunes.jpg|||d9e4a80fa7b6506d===../../images/photo_street_alfahidi.jpg|||961d7bb3bcdfc2ab===../../images/photo_product_fragrance.jpg|||0306d26fb9011a50===../../images/video_showreel_thumb.jpg|||4ad5ee31435a060a===../../images/project_campaign_cover.jpg">
+    const ME_ITEMS = [
+      { type: 'photo', cat: 'portrait', title: 'Window Light Study', location: 'Dubai Studio', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAefsnViRzXSklyXBQxtcgUzHu4O_R0nVyuudDoxyYLrkSLjkVcb6UJPx-on0SEfSA1C_mktjSp1_tMOE8xWJMWi_AaU7q6isJLsStJsLYGIebQzRTYgKs-vmCfrzRqAYgJGCWG3q8aUhg5UK-eNraqYMBe6IdZJ9TZwEKPT3Q6OoZMxZ2z6GiSfhBRtcukCbx79Qih9rn5K0WkIyhAmnNo4qNf9rhwdjjpCxmeKgtBR6djSZiXJ0oUP9GetVChyg' },
+      { type: 'photo', cat: 'landscape', title: 'Al Marmoom First Light', location: 'Dubai', src: 'https://lh3.googleusercontent.com/aida/ALJJyrCB1IwK4uhujZa6CniJVW959yb2YAv6shmjb-fzKzt0GPzsN62Pohk687WcdwMwt95V_0yjSc92z0mmHYb3yN2zlULWmDFj4vScoSh0JVjkaHHCQIIAaSBFGrn6gQ94zCi8IdrAGB8zLJ16ViN2IZTBhrPV6XKNrwsAKmIi4twUxhcXb4z2zHDVzzZsoUy8ck_UuNGJzu5Zm_YnwdetIxi9PBXca3sPYeIKJHruxQFKIVlr0bmn9X-xZVkkJQ' },
+      { type: 'photo', cat: 'street', title: 'Al Fahidi Geometry', location: 'Old Dubai', src: 'https://lh3.googleusercontent.com/aida/ALJJyrCe9_AHtbGMvWhaZ-t1gfDN_WZy8ka5zCxEPvnfXUGmZzyR-cUzk8VUtmuqr9In7fTWpOUnE7wdQzzcnDetVGiUQ_QYXMk2dSuA7fULHeYimmNJ-A6Q5V9dlW4hqnY5fjr_zsM3N8hXFAF6hHYwDqebVyJai5TChz-8sd6ZyKa_KxuJ_QhrY3EScN9f1I0O__11xxXHOI3nsKQrSvjF_a-OBP4t3wpxzbSlmHuBzM1VK8k0xNqsNyH10_EW13rd6A' },
+      { type: 'photo', cat: 'product', title: 'Amber & Travertine', location: 'Studio', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAlV-cOsrdHLwTYMPDmJLZ3KZXvu_ErLZZ6mwnHz77WpVg4jhkC8bFjaEFhEAR4GhEOQvSa8O08JS2yuItahSqmX9-xWFgWs-3iXl2SN6XtAk4jLgkh1DH5x76-iU4jsq236BdjPWTftEoJ4BgTpvC6EWNvEFNH4zMaJtW8QP6UcPKzJz6d2MFAgU1tKpmnSdll7_iyfOhHGSLKRr8CcllG7VN-k7qAcpazjGnYFCT1NYc1BkR_ioCoK2XD7jim14Gq' },
+      { type: 'video', cat: 'promotional', title: 'Dubai Director\'s Showreel', location: 'Dubai, UAE', src: 'https://lh3.googleusercontent.com/aida/ALJJyrD1MAU3CDD_brkIKx5BdVSR8L0H17Oxgg-WfMV5BggACTcd2m3NrWfmpIEu6OE2KYIYcLQS8JYP9BunjWhPoM_-7Uh-6-Cx5QPhGZe_XTBRwK8PASoxgUARceeqO2n8jF6btnYFa0UkecP6YBYzGmRB2vfk1LY6diXbeH8z2lgwAAGvhawQ9AJ44xhdSAP5X0OaVB8QaPKR3wUeDBUxGfDg8Dt0udsWwB7ifq5CifQd682khHNUPc_fzxxVRJI-' },
+      { type: 'project', cat: 'portrait', title: 'Sandstone & Linen — Dubai', location: 'd3', src: 'https://lh3.googleusercontent.com/aida/ALJJyrCQHJy5Q8niKD6ow4iFnG_p0STPrlgBlA_tq9LrehWTC6dhTlRuEdcGOHR3-jkYy14qurwILpUcR7SucjaxP1_09IkH_azApD4t6og0DAl64TxrUbW9QrHVEWm1GIrk-Tdy1pXHe2V3Qjmtn-F8dWLiPWDs5SVvnrh5khgr9g9AjkjJVXtKQtdeTA6tz0cLUP3opJ5tXvL3YOZIU8o8KuT8c5SvpnHA7kf1TskaAGyrEqymTuyyoxGRSeulyHaMdMQ' }
+    ];
+    let meType = 'all', meQuery = '';
+    function renderME() {
+      const q = meQuery.trim().toLowerCase();
+      const items = ME_ITEMS.filter(i => (meType === 'all' || i.type === meType) && (!q || i.title.toLowerCase().includes(q) || i.cat.includes(q) || i.location.toLowerCase().includes(q)));
+      document.getElementById('me-list').innerHTML = items.map((item, idx) => `
+        <article style="animation-delay: ${idx * 40}ms" class="archive-card border border-dark-outline-variant rounded-sm bg-charcoal overflow-hidden">
+          <div class="aspect-[4/3] bg-dark-surface-container-low relative overflow-hidden">
+            <img src="${item.src}" alt="${item.title}" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 border-t border-dark-outline-variant flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-muted-gold">${item.type} &middot; ${item.cat}</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface">${item.title}</h2>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant">${item.location}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+    document.getElementById('me-search').addEventListener('input', e => { meQuery = e.target.value; renderME(); });
+    document.querySelectorAll('.me-type-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.me-type-btn').forEach(x => x.className = 'me-type-btn px-3.5 py-2 rounded-sm bg-charcoal border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm uppercase shrink-0');
+      b.className = 'me-type-btn px-3.5 py-2 rounded-sm bg-muted-gold text-obsidian font-label text-label-sm uppercase shrink-0';
+      meType = b.dataset.meType;
+      renderME();
+    }));
+    renderME();
+  </script>
+
+
+</body></html>

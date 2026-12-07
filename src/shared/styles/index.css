@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-obsidian: #101010;
+  --color-charcoal: #1B1B1B;
+  --color-warm-alabaster: #F4F1EB;
+  --color-muted-gold: #C8A97E;
+  --color-success: #2E7D5B;
+  --color-light-primary: #735A36;
+  --color-dark-outline-variant: #36322E;
+  --color-light-outline-variant: #D1C5B7;
+}
+
+html {
+  background-color: #FFFFFF;
+  color: #1B1B1B;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.dark {
+  background-color: #101010;
+  color: #F4F1EB;
+}
+
+body {
+  overflow-x: clip;
+  transition: background-color 220ms ease-out, color 220ms ease-out;
+}
+
+/* Mobile-first horizontal swipe utility */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Lenis smooth scroll base rules */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Subtle editorial scrollbar adapting to light and dark modes */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F1EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1C5B7;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #735A36;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #101010;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #36322E;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #C8A97E;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
